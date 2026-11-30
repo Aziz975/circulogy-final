@@ -1,6 +1,7 @@
 
 import React from "react";
 import { motion } from "motion/react";
+import { useEffect } from "react";
 
 const headingText = {
   hidden: {},
@@ -93,6 +94,13 @@ const stats = [
 ];
 
 export default function TechnologyHero() {
+
+
+   useEffect(() => {
+    document.title = "Technology | Circulogy";
+  }, []);
+
+
   return (
     <section className="w-full bg-[#f8f8f6] px-4 py-5 sm:px-6 sm:py-7 md:px-8 lg:px-10 xl:px-[38px]">
       <div className="mx-auto w-full max-w-[1600px]">

@@ -28,6 +28,11 @@ const minerals = [
 export default function CriticalMineralsHero() {
 
 
+useEffect(() => {
+  document.title = "About Us | Circulogy";
+}, []);
+
+
   const sectionRef = useRef(null);
 
   const [isVisible, setIsVisible] = useState(false);

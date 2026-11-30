@@ -4,6 +4,7 @@ import { motion } from "motion/react"; // or: import { motion } from "framer-mot
 import { Link } from "react-router-dom";
 
 
+
 const CareersHero = () => {
   const fileInputRef = useRef(null);
   const sectionRef = useRef(null);
@@ -78,6 +79,11 @@ const CareersHero = () => {
       </span>
     );
   };
+
+
+  useEffect(() => {
+  document.title = "Careers | Circulogy";
+}, []);
 
   return (
     <section

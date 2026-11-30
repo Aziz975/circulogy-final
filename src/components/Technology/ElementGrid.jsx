@@ -581,7 +581,7 @@ export default function ElementGrid() {
             </motion.div>
 
             {/* Horizontal scroll wrapper */}
-            <div className="overflow-x-auto pb-4">
+            <div className="overflow-x-hidden pb-4">
               <div className="min-w-[700px]">
                 {/* Group numbers */}
                 <div className="mb-2 grid grid-cols-18 gap-[4px] px-1">
@@ -636,17 +636,15 @@ export default function ElementGrid() {
                         }}
                         className={`
                           relative flex h-[51px] min-w-0 flex-col justify-between rounded-[7px] border p-[5px] text-left
-                          ${
-                            target
-                              ? target.color === "rare"
-                                ? "cursor-pointer border-[#074d47] bg-[#063d38] text-white hover:bg-[#07584f]"
-                                : "cursor-pointer border-[#159b8b] bg-[#16a997] text-white hover:bg-[#0e9687]"
-                              : "cursor-default border-[#dfe2dc] bg-[#f8f9f5] text-[#59605c]"
+                          ${target
+                            ? target.color === "rare"
+                              ? "cursor-pointer border-[#074d47] bg-[#063d38] text-white hover:bg-[#07584f]"
+                              : "cursor-pointer border-[#159b8b] bg-[#16a997] text-white hover:bg-[#0e9687]"
+                            : "cursor-default border-[#dfe2dc] bg-[#f8f9f5] text-[#59605c]"
                           }
-                          ${
-                            isSelected
-                              ? "z-10 ring-2 ring-[#19cdb5] ring-offset-2 ring-offset-[#f4f6f0]"
-                              : ""
+                          ${isSelected
+                            ? "z-10 ring-2 ring-[#19cdb5] ring-offset-2 ring-offset-[#f4f6f0]"
+                            : ""
                           }
                         `}
                       >
@@ -806,15 +804,13 @@ function PeriodicTile({ symbol, number, selected, onSelect }) {
       whileTap={target ? { scale: 0.96 } : undefined}
       className={`
         h-[51px] rounded-[7px] border p-[5px] text-left
-        ${
-          target
-            ? "cursor-pointer border-[#202124] bg-[#101312] text-white hover:bg-[#202124]"
-            : "cursor-default border-[#dfe2dc] bg-[#f8f9f5] text-[#59605c]"
+        ${target
+          ? "cursor-pointer border-[#202124] bg-[#101312] text-white hover:bg-[#202124]"
+          : "cursor-default border-[#dfe2dc] bg-[#f8f9f5] text-[#59605c]"
         }
-        ${
-          isSelected
-            ? "relative z-10 ring-2 ring-[black] ring-offset-2 ring-offset-[#f4f6f0]"
-            : ""
+        ${isSelected
+          ? "relative z-10 ring-2 ring-[black] ring-offset-2 ring-offset-[#f4f6f0]"
+          : ""
         }
       `}
     >

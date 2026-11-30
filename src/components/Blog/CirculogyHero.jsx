@@ -2,10 +2,14 @@
 import React from "react";
 import { Leaf } from "lucide-react";
 import { motion } from "motion/react";
+import { useEffect } from "react";
 
 
 const CirculogyHero = () => {
 
+useEffect(() => {
+  document.title = "Blog | Circulogy";
+}, []);
 
 const headingText = {
   hidden: {},

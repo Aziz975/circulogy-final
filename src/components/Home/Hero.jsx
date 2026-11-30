@@ -1,5 +1,7 @@
 
 import React, { useRef } from "react";
+import { useEffect } from "react";
+
 import {
   motion,
   useInView,
@@ -49,6 +51,9 @@ const fadeUpVariants = {
     },
   }),
 };
+
+
+
 
 const Hero = () => {
   const sectionRef = useRef(null);
@@ -121,6 +126,10 @@ const Hero = () => {
 
   const lineOne = "Building the Mine";
   const lineTwo = "Above Ground";
+
+  useEffect(() => {
+  document.title = "Circulogy | Building a Sustainable Circular Economy";
+}, []);
 
   return (
     <section

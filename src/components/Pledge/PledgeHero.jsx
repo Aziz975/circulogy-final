@@ -5,6 +5,12 @@ export default function PledgeHero() {
   const [isVisible, setIsVisible] = useState(false);
   const imageRef = useRef(null);
 
+
+  
+useEffect(() => {
+  document.title = "Our Pledge | Circulogy";
+}, []);
+
   useEffect(() => {
     const currentImage = imageRef.current;
 

@@ -405,8 +405,6 @@ const Footer = () => {
                   whileHover={hoverLift}
                   whileTap={reduceMotion ? {} : { scale: 0.94 }}
                   href={social.url}
-                  target={/^https?:/i.test(social.url) ? "_blank" : undefined}
-                  rel={/^https?:/i.test(social.url) ? "noreferrer" : undefined}
                   aria-label={SOCIAL_LABELS[social.type] || social.type}
                   className="flex h-[46px] w-[46px] items-center justify-center rounded-full border border-[#435352] text-[#e5e9e8] transition-[border-color,background-color,color] duration-300 hover:border-[#19cdb5] hover:bg-[#19cdb5]/10 hover:text-[#19cdb5]"
                 >

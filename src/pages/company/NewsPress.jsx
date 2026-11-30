@@ -11,7 +11,7 @@ const BOILERPLATE =
   "Circulogy is a DPIIT-recognised DeepTech company building India's first integrated critical mineral and rare earth refinery. Using a proprietary hydrometallurgical process, it recovers battery-grade lithium, cobalt, nickel, graphite and manganese from spent lithium-ion batteries, and rare earth elements from NdFeB magnets, supplying them to India's EV, energy storage, electronics and defence industries. Circulogy is headquartered in Noida, Uttar Pradesh, with a refinery planned near Meerut.";
 
 const BRAND_ASSETS = [
-  { label: "Logo (for light backgrounds)", file: "/images/companylogo.png", dark: false },
+  { label: "Logo (for light backgrounds)", file: "/images/logodark.png", dark: false },
   { label: "Logo (for dark backgrounds)", file: "/images/logo-white.png", dark: true },
 ];
 

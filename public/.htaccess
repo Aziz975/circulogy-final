@@ -1,0 +1,28 @@
+# React site (public_html). Copied into dist/ by "npm run build".
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+
+  # The PHP API and uploaded images are handled by their own folders.
+  RewriteRule ^(api|uploads)(/|$) - [L]
+
+  # Real files and folders are served as-is.
+  RewriteCond %{REQUEST_FILENAME} -f [OR]
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteRule ^ - [L]
+
+  # Every other URL (/blog, /admin/dashboard, ...) loads the React app.
+  RewriteRule ^ index.html [L]
+</IfModule>
+
+<IfModule mod_headers.c>
+  # Built JS/CSS file names change on every build, so they can be cached for a long time.
+  <FilesMatch "\.(js|css|woff2?|ttf)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+  <FilesMatch "index\.html$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+</IfModule>

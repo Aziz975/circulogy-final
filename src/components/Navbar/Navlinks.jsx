@@ -9,7 +9,7 @@ const NAV_ITEMS = [
   {
     name: "Company",
     children: [
-      { name: "Our Impact", path: "/our-impact" },
+      { name: "Our Impact", path: "/impact" },
       { name: "Pledge", path: "/pledge" },
       { name: "Investor Relations", path: "/investor-relations" },
     ],

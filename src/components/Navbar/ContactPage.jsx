@@ -530,7 +530,7 @@ const ContactPage = () => {
         className="contact-reveal flex justify-center bg-[#FAFCFB] px-5 pb-8 sm:hidden"
       >
         <img
-          src="/images/material-sculpture.png"
+          src="/images/material-sculpure.png"
           alt="Recovered industrial materials"
           className="contact-material h-auto w-[190px] max-w-full object-contain"
         />

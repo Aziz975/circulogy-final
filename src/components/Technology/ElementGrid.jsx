@@ -141,6 +141,7 @@ const elements = [
   { symbol: "Si", name: "Silicon", number: 14, row: 3, col: 14 },
   { symbol: "P", name: "Phosphorus", number: 15, row: 3, col: 15 },
   { symbol: "S", name: "Sulfur", number: 16, row: 3, col: 16 },
+  { symbol: "Cl", name: "Chlorine", number: 17, row: 3, col: 17 },
   { symbol: "Ar", name: "Argon", number: 18, row: 3, col: 18 },
 
   { symbol: "K", name: "Potassium", number: 19, row: 4, col: 1 },

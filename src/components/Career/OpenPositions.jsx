@@ -588,7 +588,7 @@ const OpenPositions = () => {
               </AnimatePresence>
 
               {/* View Opening Button */}
-              <motion.a
+              {/* <motion.a
                 href={activeRole.link}
                 whileHover={
                   shouldReduceMotion
@@ -624,7 +624,7 @@ const OpenPositions = () => {
                 >
                   <ArrowUpRight size={18} strokeWidth={1.8} />
                 </motion.span>
-              </motion.a>
+              </motion.a> */}
             </div>
           </div>
         </motion.div>

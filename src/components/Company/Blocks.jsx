@@ -56,7 +56,7 @@ export function PageHero({ label, title, intro, actions }) {
           <p className="text-[11px] font-bold tracking-[0.2em] text-[#31b7a4] sm:text-[12px]">{label}</p>
         </Reveal>
         <Reveal delay={0.1}>
-          <h1 className="mt-6 max-w-[980px] text-[40px] font-bold leading-[1] tracking-[-0.05em] sm:text-[54px] md:text-[64px] xl:text-[72px]">
+          <h1 className="mt-6 max-w-[980px] text-[40px] font-bold leading-[1.2] tracking-[-0.05em] sm:text-[54px] md:text-[64px] xl:text-[72px]">
             <Heading parts={title} dark />
           </h1>
         </Reveal>

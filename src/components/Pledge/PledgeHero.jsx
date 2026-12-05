@@ -1,15 +1,16 @@
 import React, { useEffect, useRef, useState } from "react";
 import CountUp from "./CountUp";
+import { useNavigate } from "react-router-dom";
 
 export default function PledgeHero() {
   const [isVisible, setIsVisible] = useState(false);
   const imageRef = useRef(null);
 
 
-  
-useEffect(() => {
-  document.title = "Our Pledge | Circulogy";
-}, []);
+
+  useEffect(() => {
+    document.title = "Our Pledge | Circulogy";
+  }, []);
 
   useEffect(() => {
     const currentImage = imageRef.current;
@@ -30,6 +31,8 @@ useEffect(() => {
     return () => observer.disconnect();
   }, []);
 
+
+  const navigate = useNavigate();
   return (
     <section className="relative isolate overflow-hidden bg-[#f4faf7] px-5 py-12 sm:px-8 sm:py-14 lg:px-12 lg:py-12 xl:py-14">
       {/* BACKGROUND GRID */}
@@ -90,7 +93,7 @@ useEffect(() => {
             <br />
 
 
-             
+
           </h1>
 
           {/* PLEDGE DESCRIPTION */}
@@ -104,6 +107,7 @@ useEffect(() => {
           <div className="mt-7 flex flex-wrap items-center gap-x-4 gap-y-4 sm:mt-8 lg:gap-x-4">
             <button
               type="button"
+              onClick={() => navigate("/pledgeform")}
               className="flex h-[46px] shrink-0 items-center gap-3 rounded-full bg-[#35aa91] px-5 text-[13px] font-bold text-white transition duration-300 hover:-translate-y-0.5 hover:bg-[#278d78] sm:px-6 sm:text-[14px]"
             >
               I Pledge Now
@@ -128,15 +132,13 @@ useEffect(() => {
         <div className="relative order-2 mx-auto flex aspect-square w-full max-w-[430px] items-center justify-center sm:max-w-[500px] lg:max-w-none lg:translate-x-[3%]">
           {/* RESPONSIVE EARTH ORBIT */}
           <div
-            className={`relative flex aspect-square w-full items-center justify-center ${
-              isVisible ? "animate-earth-spin" : ""
-            }`}
+            className={`relative flex aspect-square w-full items-center justify-center ${isVisible ? "animate-earth-spin" : ""
+              }`}
           >
             {/* SOFT GREEN GLOW */}
             <div
-              className={`absolute left-1/2 top-1/2 aspect-square w-[76%] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#d9eee7] opacity-60 blur-[35px] sm:blur-[50px] ${
-                isVisible ? "animate-earth-spin" : ""
-              }`}
+              className={`absolute left-1/2 top-1/2 aspect-square w-[76%] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#d9eee7] opacity-60 blur-[35px] sm:blur-[50px] ${isVisible ? "animate-earth-spin" : ""
+                }`}
             />
 
             {/* OUTER RING */}
@@ -149,18 +151,18 @@ useEffect(() => {
             <div className="absolute left-1/2 top-1/2 aspect-square w-[64%] -translate-x-1/2 -translate-y-1/2 rounded-full border border-[#72c5b2] opacity-60" />
 
             {/* ORBIT DOTS */}
-          
-        <span className="absolute left-[27%] top-[13%] z-30 h-2 w-2 rounded-full bg-[#299d84] shadow-[0_0_8px_rgba(41,157,132,0.35)] sm:h-[9px] sm:w-[9px]" />
 
-        <span className="absolute left-[72%] top-[14%] z-30 h-2 w-2 rounded-full bg-[#299d84] shadow-[0_0_8px_rgba(41,157,132,0.35)] sm:h-[9px] sm:w-[9px]" />
+            <span className="absolute left-[27%] top-[13%] z-30 h-2 w-2 rounded-full bg-[#299d84] shadow-[0_0_8px_rgba(41,157,132,0.35)] sm:h-[9px] sm:w-[9px]" />
 
-        <span className="absolute left-[7%] top-[49%] z-30 h-2 w-2 rounded-full bg-[#299d84] shadow-[0_0_8px_rgba(41,157,132,0.35)] sm:h-[9px] sm:w-[9px]" />
+            <span className="absolute left-[72%] top-[14%] z-30 h-2 w-2 rounded-full bg-[#299d84] shadow-[0_0_8px_rgba(41,157,132,0.35)] sm:h-[9px] sm:w-[9px]" />
 
-        <span className="absolute right-[8%] top-[48%] z-30 h-2 w-2 rounded-full bg-[#299d84] shadow-[0_0_8px_rgba(41,157,132,0.35)] sm:h-[9px] sm:w-[9px]" />
+            <span className="absolute left-[7%] top-[49%] z-30 h-2 w-2 rounded-full bg-[#299d84] shadow-[0_0_8px_rgba(41,157,132,0.35)] sm:h-[9px] sm:w-[9px]" />
 
-        <span className="absolute bottom-[14%] left-[27%] z-30 h-2 w-2 rounded-full bg-[#299d84] shadow-[0_0_8px_rgba(41,157,132,0.35)] sm:h-[9px] sm:w-[9px]" />
+            <span className="absolute right-[8%] top-[48%] z-30 h-2 w-2 rounded-full bg-[#299d84] shadow-[0_0_8px_rgba(41,157,132,0.35)] sm:h-[9px] sm:w-[9px]" />
 
-        <span className="absolute bottom-[16%] right-[24%] z-30 h-2 w-2 rounded-full bg-[#299d84] shadow-[0_0_8px_rgba(41,157,132,0.35)] sm:h-[9px] sm:w-[9px]" />
+            <span className="absolute bottom-[14%] left-[27%] z-30 h-2 w-2 rounded-full bg-[#299d84] shadow-[0_0_8px_rgba(41,157,132,0.35)] sm:h-[9px] sm:w-[9px]" />
+
+            <span className="absolute bottom-[16%] right-[24%] z-30 h-2 w-2 rounded-full bg-[#299d84] shadow-[0_0_8px_rgba(41,157,132,0.35)] sm:h-[9px] sm:w-[9px]" />
             {/* EARTH IMAGE */}
             <div className="relative z-20 flex aspect-square w-[88%] items-center justify-center">
               <img

@@ -33,6 +33,7 @@ import ContactPage from "./components/Navbar/ContactPage.jsx";
 import PageNotFound from "./components/PageNotFound.jsx";
 import OpenPositions from "./components/Career/OpenPositions.jsx";
 import PartnersSection from "./components/Home/PartnerSection.jsx";
+import PledgeForm from "./components/Pledge/PLedgeForm.jsx";
 
 function App() {
   return (
@@ -60,6 +61,7 @@ function App() {
         <Route path="/partnerships" element={<Partnerships />} />
         <Route path="/opportunities" element={<OpenPositions />}/>
         <Route path="/partnersection" element={<PartnersSection />}/>
+        <Route path="/pledgeform" element={<PledgeForm />} />
 
 
         {/* Public admin login */}

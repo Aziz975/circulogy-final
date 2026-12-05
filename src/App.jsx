@@ -44,7 +44,7 @@ function App() {
       <Routes>
         {/* Public website routes */}
         <Route path="/" element={<Home />} />
-        {/* <Route path="/services" element={<Services />} /> */}
+        <Route path="/services" element={<Services />} />
         <Route path="/technology" element={<Technology />} />
         <Route path="/blog" element={<Blog />} />
         <Route path="/pledge" element={<Pledge />} />

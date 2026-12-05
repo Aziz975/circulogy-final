@@ -12,6 +12,7 @@ const NAV_ITEMS = [
       { name: "Our Impact", path: "/impact" },
       { name: "Pledge", path: "/pledge" },
       { name: "Investor Relations", path: "/investor-relations" },
+      { name: "Services", path: "/services" },
     ],
   },
   {

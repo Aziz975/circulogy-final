@@ -27,6 +27,7 @@ export const DEFAULT_FOOTER = {
         { label: "Blog", url: "/blog" },
         { label: "Pledge", url: "/pledge" },
         { label: "Career", url: "/career" },
+        { label: "Services", url: "/services" },
       ],
     },
     {
